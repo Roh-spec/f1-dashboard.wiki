@@ -3,31 +3,31 @@
 
 ---
 
-**🏠 [Home](Home)**
+**[Home](Home)**
 
 ---
 
-**🚦 PIT LANE**  
+**PIT LANE**  
 *Get up and running*
-- [🚀 Getting Started](Getting-Started)
-- [🗂️ Pages Guide](Pages-Guide)
-- [🛠️ Troubleshooting](Troubleshooting)
-- [❓ FAQ](FAQ)
+- [Getting Started](Getting-Started)
+- [Pages Guide](Pages-Guide)
+- [Troubleshooting](Troubleshooting)
 
-**📡 TELEMETRY**  
+**TELEMETRY**  
 *How it works*
-- [🏛️ Architecture](Architecture)
-- [📐 Analysis Methodology](Analysis-Methodology)
-- [💾 Data Sources & Caching](Data-Sources-and-Caching)
+- [Architecture](Architecture)
+- [Analysis Methodology](Analysis-Methodology)
+- [Background and Rationale](Background-and-Rationale)
+- [Data Sources & Caching](Data-Sources-and-Caching)
 
-**🔧 GARAGE**  
+**GARAGE**  
 *Build with us*
-- [🤝 Contributing](Contributing)
-- [🗺️ Roadmap](Roadmap)
+- [Contributing](Contributing)
+- [Roadmap](Roadmap)
 
 ---
 
-**🔗 LINKS**
-- [📦 Repository](https://github.com/Roh-spec/f1-dashboard)
-- [🐛 Report an Issue](https://github.com/Roh-spec/f1-dashboard/issues)
-- [📄 MIT License](https://github.com/Roh-spec/f1-dashboard/blob/main/LICENSE)
+**LINKS**
+- [Repository](https://github.com/Roh-spec/f1-dashboard)
+- [Report an Issue](https://github.com/Roh-spec/f1-dashboard/issues)
+- [MIT License](https://github.com/Roh-spec/f1-dashboard/blob/main/LICENSE)
