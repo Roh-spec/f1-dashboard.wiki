@@ -19,13 +19,13 @@ The main page. For the selected weekend it shows:
   - *Qualifying*: Q1/Q2/Q3 tables plus top-3 podium cards
   - *Race*: classification, status, points, gap to leader
 - **Qualifying telemetry:** track-map dominance, corner inspector, waveform traces
-- **Race intelligence:** tyre strategy timeline, degradation curves, pit window matrix, qualifying vs race pace
+- **Race intelligence:** tyre strategy timeline, degradation curves, pit window matrix, and a qualifying-vs-race overlay of each top-3 qualifier's fastest laps
 - **Championship standings:** WDC and WCC as of the selected round
 - Previous / next race buttons for quick stepping through the calendar
 
 ## 3. Driver Comparison (`pages/3_Driver_Compare.py`)
 
-Pick two drivers from the selected season. Shows career dossiers (starts, wins, podiums, points) and a round-by-round **championship points progression** chart (Altair).
+Choose a season (this page has its own season selector, independent of Race Select) and two drivers. Shows career dossiers (starts, wins, podiums, points) and a round-by-round **championship points progression** chart (Altair). Arriving from the Racers' Wiki pre-selects Driver A.
 
 ## 4. Team Wiki (`pages/4_Team_Wiki.py`)
 
