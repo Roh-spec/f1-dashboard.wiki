@@ -6,8 +6,8 @@ Expected. FastF1 downloads several MB of telemetry the first time. Later loads o
 ## "No data" or empty charts for an older season
 Telemetry before 2018 is often incomplete (missing brake, gear, or tyre data). Try 2018 or later.
 
-## Weather or incident panels are blank
-OpenF1 data is mainly available for **2023+**. Older seasons simply won't have it.
+## The time-delta panel disagrees with the official gap
+The delta panels use FastF1's `delta_time`, which FastF1 documents as deprecated and not very accurate. Treat it as a guide to where time is won or lost, and check exact gaps against official sector times. See [Analysis Methodology](Analysis-Methodology#3-distance-aligned-waveform-telemetry).
 
 ## Standings look out of date right after a race
 Jolpica can lag shortly after a Grand Prix finishes. Wait a little and refresh (results are cached for up to an hour; clear the Streamlit cache to force it).
