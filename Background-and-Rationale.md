@@ -134,7 +134,7 @@ and require at least 8 laps to remain, otherwise the compound is skipped.
 **How.**
 
 $$
-\tilde t_l=\operatorname*{median}_{d}\ t_{d,l}\qquad\qquad \text{Median Race Pace}=\operatorname*{median}_{l}\ \tilde t_l
+\tilde t_l=\mathrm{median}_{d}\left(t_{d,l}\right)\qquad\qquad \text{Median Race Pace}=\mathrm{median}_{l}\left(\tilde t_l\right)
 $$
 
 **Why a median across drivers.** Pit laps and a few lapped cars are outliers on any given lap. The median ignores them, so the line mostly reflects *the pack*. Safety Car and VSC periods still show up as clear spikes, which is why the incident overlay lines up with the trace.
@@ -238,7 +238,7 @@ $$
   and with aerodynamic downforce (lift coefficient $C_L$, frontal area $A$, air density $\rho$, car mass $m$) it becomes
 
 $$
-v_{\max}^{2}=\frac{\mu\,g\,r}{1-\dfrac{\mu\,\rho\,C_L\,A\,r}{2m}}
+v_{\max}^{2}=\frac{\mu\,g\,r}{1-\frac{\mu\,\rho\,C_L\,A\,r}{2m}}
 $$
 
   This is textbook vehicle dynamics [17] and is shown here only to explain why apex speed is informative: downforce raises cornering speed. The dashboard does not compute these formulas. It reads the measured minimum speed.
