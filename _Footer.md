@@ -1,0 +1,1 @@
+Fan-made and unofficial. Not affiliated with Formula 1 or the FIA. Code licensed under [MIT](https://github.com/Roh-spec/f1-dashboard/blob/main/LICENSE).
