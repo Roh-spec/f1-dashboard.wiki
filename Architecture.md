@@ -23,6 +23,7 @@ app.py  (entrypoint: page config, cache setup, hidden st.navigation, top bar)
 - Registers the five pages with `st.Page` and `st.navigation(..., position="hidden")`.
 - Injects CSS and renders the custom top bar via `ui.py`.
 - Resets a `_topbar_rendered_in_run` guard each rerun so the bar renders exactly once.
+- Reloads `ui` and `sessions` on every run (`importlib.reload`), so edits to those files show up without restarting the server.
 
 ## Data layer: `sessions.py`
 
@@ -48,7 +49,14 @@ The "Circuit Slate" design system: global CSS, fonts (Titillium Web, JetBrains M
 
 ## State
 
-Cross-page state is minimal: `selected_year`, `selected_race`, and `selected_event`, set on Race Select (and by the previous/next buttons on Race Analysis) and read by the Dashboard.
+Cross-page state lives in Streamlit session state:
+
+| Key | Set by | Read by | Purpose |
+|---|---|---|---|
+| `selected_year`, `selected_race`, `selected_event` | Race Select; the previous/next buttons on Race Analysis | Race Analysis | Which weekend to load |
+| `compare_driver_prefill` | Racers' Wiki (compare buttons) | Driver Comparison | Pre-selects Driver A |
+| `compare_season_prefill` | Not set in any page I checked | Driver Comparison | Pre-selects the season, if present |
+| `_topbar_rendered_in_run` | `app.py` (reset each rerun) and `ui.render_topbar` | `ui.render_topbar` | Makes sure the top bar renders once per rerun |
 
 ## Design decisions worth knowing
 
