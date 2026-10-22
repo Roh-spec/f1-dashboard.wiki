@@ -26,10 +26,18 @@ The project stores no data of its own. Everything is fetched at runtime.
 | Layer | Mechanism | Lifetime |
 |---|---|---|
 | FastF1 telemetry | On-disk (`fastf1.Cache`) | Persistent until deleted |
-| Schedules / session loads | `@st.cache_resource` | 1 hour |
-| Standings and most Jolpica queries | `@st.cache_data` | 1 hour |
-| OpenF1 queries, Wikipedia blurbs, title lists | `@st.cache_data` | 24 hours |
+| Season schedule (`get_schedule`) | `@st.cache_data`, no TTL | Until the server restarts or the cache is cleared |
+| Loaded sessions (`load_session_data`) | `@st.cache_resource` | 1 hour |
+| Standings, driver and team directories, season calendars, constructor history (Jolpica) | `@st.cache_data` | 1 hour |
+| OpenF1 (session keys, weather, race control, stints, practice tables) | `@st.cache_data` | 24 hours |
+| Jolpica race-laps fallback | `@st.cache_data` | 24 hours |
+| WDC / WCC title lists | `@st.cache_data` | 24 hours |
+| Wikipedia summaries (track, team, driver) | `@st.cache_data` | 24 hours |
 | News feed | `@st.cache_data` | 30 minutes |
+
+Jolpica requests go to `https://api.jolpi.ca/ergast/f1`, with `https://ergast.com/api/f1` configured as a fallback base URL.
+
+If the FastF1 cache folder cannot be created, the app falls back to a temporary directory, so cached telemetry will not persist between runs.
 
 ## Clearing caches
 
