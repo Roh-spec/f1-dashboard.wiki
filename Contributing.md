@@ -21,8 +21,18 @@ Contributions of all sizes are welcome.
 ## Adding a page
 
 1. Create `pages/6_Your_Page.py`.
-2. Register it in `app.py` with `st.Page(...)` and add it to `st.navigation`, `route_map`, and `url_to_index`.
-3. Add it to the top bar in `ui.py`.
+2. In `app.py`:
+   - create it with `st.Page("pages/6_Your_Page.py", title=..., url_path=...)`
+   - add it to the list passed to `st.navigation(...)`
+   - add it to `route_map` (the key is the label shown in the top bar)
+   - add its `url_path` to `url_to_index` with its position in the bar
+3. In `ui.render_topbar`, add the same label to the `options` list and a matching [Bootstrap icon](https://icons.getbootstrap.com/) name to `icons`. The two lists must be the same length, and the order must match `url_to_index`.
+
+Watch the labels: the top bar uses **"Driver Compare"** while the page title is "Driver Comparison". The label in `options` must match the key in `route_map` exactly, or navigation will not work.
+
+## Keeping the docs accurate
+
+If you change an analysis constant or formula (for example the 0.055 s/lap fuel adjustment or the 0.7 s cliff threshold), update the parameter table in [Analysis Methodology](Analysis-Methodology) in the same pull request.
 
 ## Testing checklist
 
